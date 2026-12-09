@@ -9,7 +9,7 @@ A short DIY recipe for making Madam Moiselle perfume at home: an original
 mandarin, bergamot, orange blossom; heart Turkish rose, jasmine, ylang ylang,
 mimosa; base patchouli, white musk, vanilla, vetiver, tonka, opoponax).
 The recipe gives ingredients, proportions, maceration steps and safety notes
-in 570 characters.
+in 457 characters.
 
 ## Run it
 
